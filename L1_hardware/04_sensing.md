@@ -18,7 +18,7 @@
 
 ## 2. 视觉
 
-- **头部**：双目或 RGB-D 深度相机，比如 Intel RealSense（2025 年已分拆独立）、奥比中光、Stereolabs ZED。
+- **头部**：双目或 RGB-D 深度相机，比如 Intel RealSense（2025 年已分拆独立；2026-12 被 Cognex 收购，见 [intel_robotics/05](../intel_robotics/05_affiliates_training_foundry.md)）、奥比中光、Stereolabs ZED。
 - **腕部相机**：对精细操作至关重要。
 - **掌心相机**：新趋势，比如 Figure 03。
 - **关键工程点**：

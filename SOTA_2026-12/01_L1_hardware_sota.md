@@ -132,8 +132,8 @@
 
 | 平台 | 参数 | 采用者 | 证据 |
 |---|---|---|---|
-| **NVIDIA Jetson Thor T5000** | FP4 算力 2,070 TFLOPS，128 GB 内存，千片价 2,999 美元 | Atlas、1X NEO、智元 A3 Ultra、宇树 H2 Plus、NEURA 等。**除 Tesla 之外的事实标准** | 〔官方〕 |
-| Jetson Thor **T4000**（2026 年 1 月） | 1,200 TFLOPS，64 GB，功耗 40–70 W，千片价 1,999 美元 | 中端机型 | 〔官方〕，上市后实际价格〔未证实〕 |
+| **NVIDIA Jetson Thor T5000** | FP4 算力 2,070 TFLOPS，128 GB 内存，千片价 2,999 美元，**2026 年 7 月涨到 4,999 美元**（见 [芯片专题](../onboard_chips/02_main_compute_soc.md)） | Atlas、1X NEO、智元 A3 Ultra、宇树 H2 Plus、NEURA 等。**除 Tesla 之外的事实标准** | 〔官方〕 |
+| Jetson Thor **T4000**（2026 年 1 月） | 1,200 TFLOPS，64 GB，功耗 40–70 W，千片价 1,999 美元，2026 年 7 月涨到约 2,999 美元 | 中端机型 | 〔官方〕，上市后实际价格〔未证实〕 |
 | **Tesla AI5** | 2026 年 4 月流片；**先给 Optimus 用**，汽车继续用 AI4；2027 年 4 月前后上车 | Optimus | ✔〔官方〕财报会 |
 | 高通 Dragonwing IQ10 | 350 TOPS，支持 20 路以上摄像头；还有一个 700 TOPS 的参考设计，统计口径不明 | 加速进化 Booster、VinMotion | 〔官方〕 |
 | 地平线 / 地瓜 RDK S100 / S100P | 80 / 128 TOPS；**一颗芯片同时负责"大脑"（感知）和"小脑"（运动控制）**；约 900–1,000 美元 | 乐聚、逐际动力等 | 〔官方〕 |
